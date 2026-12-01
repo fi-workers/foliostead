@@ -36,16 +36,16 @@
 		"markdown-it": "15.0.3"
 	},
 	"devDependencies": {
-		"@ast-grep/cli": "0.51.2",
+		"@ast-grep/cli": "0.51.3",
 		"@fi-workers/lint": "0.1.2",
-		"@types/node": "24.19.2",
+		"@types/node": "24.19.4",
 		"builtin-modules": "5.5.0",
 		"esbuild": "0.28.2",
-		"knip": "6.45.1",
+		"knip": "6.49.0",
 		"obsidian": "1.14.4",
-		"oxfmt": "0.78.0",
-		"oxlint": "1.93.0",
-		"oxlint-tsgolint": "7.0.2007",
+		"oxfmt": "0.80.0",
+		"oxlint": "1.95.0",
+		"oxlint-tsgolint": "7.0.2009",
 		"typescript": "7.0.2"
 	},
 	"engines": {
