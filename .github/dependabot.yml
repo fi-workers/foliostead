@@ -18,9 +18,7 @@ updates:
       - dependency-name: oxfmt
       - dependency-name: oxlint
       - dependency-name: oxlint-tsgolint
-      # TypeScript 메이저는 공용 린트(@fi-workers/lint)와 같이 움직인다.
       - dependency-name: typescript
-        update-types: ['version-update:semver-major']
       # Node 24 LTS(.nvmrc 24.22.1)에 맞춘 타입이다. Node를 올릴 때 같이 올린다.
       - dependency-name: '@types/node'
         update-types: ['version-update:semver-major']
