@@ -33,7 +33,7 @@
 		"verify": "npm run format:check && npm run lint && npm run knip && npm run ast-grep && npm run build"
 	},
 	"dependencies": {
-		"markdown-it": "15.0.3"
+		"markdown-it": "15.3.0"
 	},
 	"devDependencies": {
 		"@ast-grep/cli": "0.51.2",
