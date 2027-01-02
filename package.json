@@ -38,11 +38,11 @@
 	"devDependencies": {
 		"@ast-grep/cli": "0.51.2",
 		"@fi-workers/lint": "0.1.2",
-		"@types/node": "24.19.4",
+		"@types/node": "24.19.5",
 		"builtin-modules": "5.5.0",
 		"esbuild": "0.28.2",
 		"knip": "6.45.1",
-		"obsidian": "1.14.4",
+		"obsidian": "1.16.0",
 		"oxfmt": "0.78.0",
 		"oxlint": "1.93.0",
 		"oxlint-tsgolint": "7.0.2007",
